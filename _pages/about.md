@@ -1267,8 +1267,7 @@ redirect_from:
   </section>
 
   <footer class="wl-footer">
-    Homepage content maintained by Wanglong Lu. Design refreshed with a compact academic portfolio layout.
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=longlongaaago.github.io" alt="Visitors" style="vertical-align: middle; margin-left: 6px;">
+    <span class="wl-no-zoom"><img src="https://visitor-badge.laobi.icu/badge?page_id=longlongaaago.github.io" alt="Visitors"></span>
   </footer>
 </div>
 
