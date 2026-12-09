@@ -1146,6 +1146,14 @@ redirect_from:
         <span>I am currently working at Nasdaq as a Senior Data Scientist.</span>
       </li>
       <li>
+        <time datetime="2026-12-05">Dec. 2026</time>
+        <span>Our paper "<a href="{{ '/publication/plaid_few_shot_biometric_verification' | relative_url }}">PLAID: Patch Gaussian Latent Discriminant Modeling for Few-Shot Biometric Image Verification</a>" is available on <a href="https://arxiv.org/abs/2612.08487">arXiv</a>, with the implementation available on <a href="https://github.com/LonglongaaaGo/PLAID">GitHub</a>.</span>
+      </li>
+      <li>
+        <time datetime="2026-12-01">Dec. 2026</time>
+        <span>Our paper "<a href="{{ '/publication/cmrc_zero_shot_anomaly_detection' | relative_url }}">CMRC: Consistent Multi-Level Representation Calibration for Cross-Domain Zero-Shot Anomaly Detection</a>" has been published in Neurocomputing. The paper is available on <a href="https://doi.org/10.1016/j.neucom.2026.135866">ScienceDirect</a>.</span>
+      </li>
+      <li>
         <time datetime="2026-11-12">Nov. 2026</time>
         <span>I attended <a href="https://necec.ieeenl.ca/">NECEC 2026</a> in St. John's as an invited representative of Nasdaq Verafin. I also supported presentations by students from Prof. Xianta Jiang's group at Memorial University, where I collaborate on robotics research. <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7527759451609735168/">LinkedIn</a></span>
       </li>
