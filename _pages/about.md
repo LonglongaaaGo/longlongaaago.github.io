@@ -923,7 +923,7 @@ redirect_from:
       <h2 class="wl-headline">Applied multimodal intelligence for generative vision and production AI systems.</h2>
       <p class="wl-lead">I develop multimodal and generative AI methods for high-resolution visual computing, efficient model adaptation, and reliable real-world deployment.</p>
       <p class="wl-lead">At Nasdaq, I build production machine learning systems for financial applications. My research spans generative image editing, restoration, super-resolution, multimodal learning, and parameter-efficient fine-tuning.</p>
-      <p>My research output includes {{ site.data.research_profile.publication_total }} scholarly works overall (author-reported total), with {{ site.data.research_profile.published_first_author }} published first-author papers, co-first-authored DocPure, and corresponding-authored EchoSR. I am also a co-inventor on {{ site.data.patents.patents | size }} granted Chinese invention patents assigned to Wenzhou University at grant.</p>
+      <p>My research output includes {{ site.data.research_profile.publication_total }} scholarly works overall (author-reported total), with {{ site.data.research_profile.published_first_author }} published first-author papers, co-first-authored DocPure, and corresponding-authored EchoSR and CMRC. I am also a co-inventor on {{ site.data.patents.patents | size }} granted Chinese invention patents assigned to Wenzhou University at grant.</p>
       <div class="wl-focus" aria-label="Research focus">
         <span class="wl-chip">Multimodal Intelligence</span>
         <span class="wl-chip is-blue">Generative AI</span>
@@ -995,15 +995,15 @@ redirect_from:
       <h2 id="overview">// research overview</h2>
     </div>
     <div class="wl-overview">
-      <p class="wl-overview-copy">My work develops applied multimodal intelligence across generative image editing, document restoration, image restoration, super-resolution, efficient adaptation, assistive vision, and production machine learning. The unifying goal is to build models that preserve structure, remain controllable at high resolution, adapt efficiently, and operate reliably under real system constraints.</p>
+      <p class="wl-overview-copy">My work develops applied multimodal intelligence across generative image editing, document restoration, image restoration, super-resolution, efficient adaptation, few-shot verification, anomaly detection, assistive vision, and production machine learning. The unifying goal is to build models that preserve structure, remain controllable at high resolution, adapt efficiently, and operate reliably under real system constraints.</p>
       <button class="wl-overview-visual" type="button" data-overview-zoom-open aria-controls="research-overview-expanded" aria-expanded="false" aria-label="Open research overview image in a larger view">
-        <img src="{{ '/images/research-overview.svg' | relative_url }}" alt="Research overview map across generative vision, restoration, efficient adaptation, assistive vision, and applied ML systems">
+        <img src="{{ '/images/research-overview.svg' | relative_url }}" alt="Research overview across generative editing, restoration, efficient adaptation, verification and anomaly detection, assistive vision, and applied ML systems">
         <span class="wl-zoom-icon" aria-hidden="true"></span>
       </button>
       <div id="research-overview-expanded" class="wl-lightbox" role="dialog" aria-modal="true" aria-label="Enlarged research overview image" hidden>
         <button class="wl-lightbox-backdrop" type="button" data-overview-zoom-close aria-label="Close enlarged research overview image"></button>
         <div class="wl-lightbox-frame">
-          <img src="{{ '/images/research-overview.svg' | relative_url }}" alt="Research overview map across generative vision, restoration, efficient adaptation, assistive vision, and applied ML systems">
+          <img src="{{ '/images/research-overview.svg' | relative_url }}" alt="Research overview across generative editing, restoration, efficient adaptation, verification and anomaly detection, assistive vision, and applied ML systems">
         </div>
         <button class="wl-lightbox-close" type="button" data-overview-zoom-close aria-label="Close enlarged research overview image">x</button>
       </div>

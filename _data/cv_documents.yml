@@ -1,6 +1,6 @@
 ---
-updated: October 06, 2026
-updated_iso: '2026-10-06'
+updated: December 08, 2026
+updated_iso: '2026-12-08'
 documents:
 - id: resume
   title: Applied Scientist
@@ -45,9 +45,9 @@ documents:
   title: Full CV
   description: Research, experience, publications & service
   pdf: "/files/cv/Wanglong_Lu_CV.pdf"
-  updated: October 06, 2026
-  updated_iso: '2026-10-06'
-  pages: 5
+  updated: December 08, 2026
+  updated_iso: '2026-12-08'
+  pages: 6
   image_width: 1063
   image_height: 1375
   images:
@@ -56,3 +56,4 @@ documents:
   - "/images/cv/cv-page-3.png"
   - "/images/cv/cv-page-4.png"
   - "/images/cv/cv-page-5.png"
+  - "/images/cv/cv-page-6.png"

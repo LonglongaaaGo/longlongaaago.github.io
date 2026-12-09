@@ -26,7 +26,7 @@ redirect_from:
 
 <!-- <div style="text-align: justify"> -->
 Wanglong Lu currently serves as a **Senior Data Scientist** in AI/Analytics at Nasdaq, Canada, and is based in **St. John's, NL, Canada**.
-His research output totals **{{ site.data.research_profile.publication_total }} scholarly works** (author-reported), including **{{ site.data.research_profile.published_first_author }} published first-author papers**, co-first-authored DocPure, and corresponding-authored EchoSR. The linked catalogue below includes preprints and a dissertation and is not the complete accepted-paper count.
+His research output totals **{{ site.data.research_profile.publication_total }} scholarly works** (author-reported), including **{{ site.data.research_profile.published_first_author }} published first-author papers**, co-first-authored DocPure, and corresponding-authored EchoSR and CMRC. The linked catalogue below includes preprints and a dissertation and is not the complete accepted-paper count.
 <!-- He also holds positions as an **Adjunct Supervisor** for PhD and Master's students at Memorial University of Newfoundland and Wenzhou University, working in close collaboration with Prof. Xianta Jiang and Prof. Hanli Zhao.  </div> -->
 
 <!-- I am a Ph.D. student at Ubiquitous Computing and Machine Learning Research Lab ([UCML](https://sites.google.com/view/ucmi/home)), Memorial University of Newfoundland. -->
