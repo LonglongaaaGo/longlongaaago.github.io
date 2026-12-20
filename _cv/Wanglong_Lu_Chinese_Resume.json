@@ -52,6 +52,10 @@
         "提出多 patch 编码与全局 / 局部扩散采样，无需微调即可在 <b>单张 RTX 3090 上编辑 8K 图像</b>；构建 <b>3 个基准、共 1,188 张图像</b>，评估 SDXL / ControlNet。",
         "UHRSDEdit 4K - 8K 区域 <b>crop-FID 7.45 vs. 18.76</b>（SDXL + bicubic），降低 <b>60.3%</b>。<a href='https://github.com/LonglongaaaGo/UltraDiffEdit'>[代码]</a>"
       ]},
+      {"kind": "entry", "title": "<a href='https://arxiv.org/abs/2612.08487'>PLAID | 少样本签名与指纹验证</a>", "detail": "第一作者 · arXiv 预印本 2026.12"},
+      {"kind": "bullets", "items": [
+        "提出<b>免训练</b>少样本验证方法，对预训练网络的 patch 特征做高斯建模；ViT-Base 在<b>全部 8 个签名 / 指纹基准</b>上 AUROC 均为对比方法中最高（CEDAR <b>0.997</b>、Digital Persona <b>0.993</b>），适配 <b>16 种骨干网络</b>。<a href='https://github.com/LonglongaaaGo/PLAID'>[代码]</a>"
+      ]},
       {"kind": "entry", "title": "<a href='https://doi.org/10.1109/TVCG.2024.3434386'>FACEMUG | 多模态局部人脸编辑</a>", "detail": "第一作者 · TVCG 2025（在线 2024）"},
       {"kind": "bullets", "items": [
         "设计多模态特征融合与自监督潜空间变形，支持 <b>文本、草图、语义图、色彩图、参考图和属性标签 6 种输入</b>，保留未编辑区域。",
@@ -75,10 +79,9 @@
         "设计潜扩散风格提示与风格调制聚合；<b>4 步去噪</b>，RTX 3080 Ti 上 512 × 512 达 <b>12.3 FPS</b>；WebPhoto-Test <b>FID 74.25 vs. CodeFormer 83.17</b>，降低 <b>10.7%</b>。",
         "CelebA-Test 下游评估：<b>FAN 关键点 NME 6.08% → 2.43%</b>；<b>HSEmotion 一致率 79.73% → 86.03%</b>。参照为模型在干净图像上的输出，非人工真值。<a href='https://github.com/LonglongaaaGo/VSPBFR'>[代码]</a>"
       ]},
-      {"kind": "section", "text": "其他开发与落地经历"},
-      {"kind": "entry", "title": "本地 Agentic Code Editor | Nasdaq 内部探索原型", "detail": "2026"},
+      {"kind": "entry", "title": "<a href='https://doi.org/10.1016/j.neucom.2026.135866'>CMRC | 跨域零样本异常检测</a>", "detail": "通讯作者 · Neurocomputing（在线 2026）"},
       {"kind": "bullets", "items": [
-        "构建可运行的本地 AI 编辑器，通过模型 API 与 <b>agentic loop</b> 按任务选择代码生成、审查或 shell 执行；支持 <b>定位 bug、修改代码、自动修复并根据执行反馈迭代</b>。尚未获批为正式生产产品。"
+        "在像素、图像与语义层面校准跨域决策信号，使源域阈值更好地迁移到新领域；评估 <b>15 个工业与医学基准</b>。"
       ]},
       {"kind": "section", "text": "荣誉、专利与学术服务"},
       {"kind": "paragraph", "text": "<b>荣誉：</b>纽芬兰纪念大学计算机科学系杰出研究奖（博士，2023）；温州市计算机学会创新创业奖一等奖（队长，2024）；浙江省优秀毕业生（2018）。"},

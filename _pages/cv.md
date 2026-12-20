@@ -118,9 +118,6 @@ Hangzhou, China
 
 Selected Engineering Projects
 ======
-* **Local Agentic Code Editor: Nasdaq Internal Exploratory Prototype (2026)**
-  * Built a working local AI code-editor prototype connecting **language-model APIs** to an **agentic loop** that selects code generation, code review or shell-tool execution based on the task.
-  * Supports **bug diagnosis, code edits and automatic fixes**, using execution feedback to iterate and determine the next action. This remains an exploratory internal prototype, not an approved production product.
 * **AI Headshot Generation Deployment**
   * Implemented model invocation and application deployment for AI-generated headshots.
 

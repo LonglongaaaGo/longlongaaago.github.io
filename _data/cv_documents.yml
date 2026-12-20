@@ -1,13 +1,13 @@
 ---
-updated: December 08, 2026
-updated_iso: '2026-12-08'
+updated: December 20, 2026
+updated_iso: '2026-12-20'
 documents:
 - id: resume
   title: Applied Scientist
   description: Method design, experiments & applied research
   pdf: "/files/cv/Wanglong_Lu_Applied_Scientist_Resume.pdf"
-  updated: October 06, 2026
-  updated_iso: '2026-10-06'
+  updated: December 20, 2026
+  updated_iso: '2026-12-20'
   pages: 2
   image_width: 1063
   image_height: 1375
@@ -19,8 +19,8 @@ documents:
   unlisted: true
   description: ML systems, deployment & AI tooling
   pdf: "/files/cv/Wanglong_Lu_ML_Engineer_Resume.pdf"
-  updated: October 06, 2026
-  updated_iso: '2026-10-06'
+  updated: December 20, 2026
+  updated_iso: '2026-12-20'
   pages: 2
   image_width: 1063
   image_height: 1375
@@ -33,8 +33,8 @@ documents:
   reveal_label: DL
   description: 算法研究、项目成果与产业落地
   pdf: "/files/cv/Wanglong_Lu_Chinese_Resume.pdf"
-  updated: October 06, 2026
-  updated_iso: '2026-10-06'
+  updated: December 20, 2026
+  updated_iso: '2026-12-20'
   pages: 2
   image_width: 1034
   image_height: 1462
@@ -45,8 +45,8 @@ documents:
   title: Full CV
   description: Research, experience, publications & service
   pdf: "/files/cv/Wanglong_Lu_CV.pdf"
-  updated: December 08, 2026
-  updated_iso: '2026-12-08'
+  updated: December 20, 2026
+  updated_iso: '2026-12-20'
   pages: 6
   image_width: 1063
   image_height: 1375
