@@ -1,3 +1,6 @@
+% General-purpose resume (no target company) for the user's own manual applications.
+% Roles: Applied Scientist, Research Scientist, ML Engineer, Research Engineer.
+% Every fact comes from the verified profile and earlier reviewed resumes in this repository.
 \documentclass[11pt,letterpaper]{article}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
@@ -9,7 +12,7 @@
 \renewcommand{\familydefault}{\sfdefault}
 \definecolor{ink}{HTML}{202A26}
 \definecolor{muted}{HTML}{505A55}
-\hypersetup{colorlinks=true,urlcolor=ink,pdftitle={Wanglong Lu - Applied Scientist Resume},pdfauthor={Wanglong Lu}}
+\hypersetup{colorlinks=true,urlcolor=ink,pdftitle={Wanglong Lu - Resume},pdfauthor={Wanglong Lu}}
 \ifdefined\pdfgentounicode\input{glyphtounicode}\pdfgentounicode=1\fi
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{1.5pt}
@@ -25,10 +28,10 @@
 \newenvironment{points}{\begin{list}{\textbullet}{\setlength{\leftmargin}{12pt}\setlength{\itemsep}{1.2pt}\setlength{\parsep}{0pt}\setlength{\topsep}{1.5pt}\setlength{\partopsep}{0pt}}}{\end{list}}
 \newcommand{\project}[2]{\par\addvspace{3pt}\textbf{#1}\hfill{\small #2}\par}
 \begin{document}
-\fontsize{10.5}{12.7}\selectfont
+\fontsize{10.5}{12.9}\selectfont
 \raggedright
 {\fontsize{25}{28}\selectfont\bfseries Wanglong Lu}\par
-{\large Senior Data Scientist \textbar\ Applied ML \& Generative Vision}\par
+{\large Applied Scientist \textbar\ Machine Learning, Generative AI \& Computer Vision}\par
 St. John's, NL, Canada \textbar\ \href{mailto:lwlxhl@gmail.com}{lwlxhl@gmail.com} \textbar\
 \href{https://longlongaaago.github.io/}{Website} \textbar\
 \href{https://github.com/LonglongaaaGo}{GitHub} \textbar\
@@ -36,101 +39,98 @@ St. John's, NL, Canada \textbar\ \href{mailto:lwlxhl@gmail.com}{lwlxhl@gmail.com
 \href{https://scholar.google.com/citations?user=TuxCf4UAAAAJ}{Google Scholar}
 
 \cvsection{Profile}
-Computer Science Ph.D.; \textbf{30 scholarly works overall} (author-reported), including six published first-author papers and \textbf{IEEE TNNLS/TVCG}. Designs \textbf{financial ML and generative vision}; \textbf{NeurIPS} research integrated into \textbf{Hugging Face PEFT}.
+Applied scientist with a Ph.D. in Computer Science, working on \textbf{multimodal and generative AI}, \textbf{high-resolution vision} and \textbf{efficient model adaptation}. As a Senior Data Scientist at Nasdaq, I build \textbf{production ML systems for financial applications}, including a \textbf{RAG assistant now used internally}. My research includes \textbf{six published first-author papers} (IEEE TNNLS, IEEE TVCG, Pattern Recognition), a \textbf{NeurIPS 2025} fine-tuning method integrated into \textbf{Hugging Face PEFT}, and public code and datasets.
 
 \cvsection{Technical Skills}
-\textbf{Research:} Experimental design, model evaluation, feature selection, few-shot learning; Python, PyTorch, CUDA.\par
-\textbf{ML \& GenAI:} Latent diffusion, Transformers, multimodal conditioning, PEFT/LoRA, Hugging Face, RAG.\par
-\textbf{ML systems:} FastAPI, Mangum, PostgreSQL; AWS SageMaker, Bedrock, Lambda, S3, Docker, SLURM.
+\textbf{Machine Learning:} PyTorch, Hugging Face Transformers/PEFT, fine-tuning (LLaMA 2, ViT), few-shot classification, CNNs, ensemble feature selection.\par
+\textbf{Generative \& Multimodal AI:} latent diffusion (SDXL, ControlNet), GANs, CLIP/BLIP-2, image editing, inpainting and restoration, RAG, Amazon Bedrock.\par
+\textbf{Evaluation:} benchmark and dataset construction, AUROC, FID, LPIPS, PSNR/SSIM, OCR word accuracy, multi-seed and cross-dataset tests, user studies with significance testing.\par
+\textbf{Software \& Cloud:} Python, SQL, C++, Bash, Git; AWS (SageMaker, S3, Lambda, IAM), FastAPI, PostgreSQL, Docker; CUDA, SLURM.
 
 \cvsection{Professional Experience}
 \company{Nasdaq}{St. John's, NL, Canada}
 \position{Senior Data Scientist, AI/Analytics}{Mar. 2025 -- Present}
 \begin{points}
-\item Designed cross-scale ensemble feature selection for \textbf{cheque-fraud ML (CFML)}, removing \textbf{77.2\% of input features} while retaining competitive performance in evaluations.
-\item Designed \textbf{feature engineering with PyTorch/CUDA-accelerated feature-label AUROC screening}; used \textbf{Amazon Bedrock} to assess candidate features' semantic plausibility.
-\item Mentored \textbf{cheque OCR} research on perceptually aligned quality metrics, culminating in a student presentation; guided \textbf{tabular-data generation} leading to a \href{https://doi.org/10.21203/rs.3.rs-7624993/v1}{\textbf{StDDPM manuscript submission}}.
-\item Mentored a \textbf{work-term student on an input payload checker} (from Jun. 2026) and a \textbf{Mitacs student on GNN-based crime-ring detection} (from Sep. 2026).
-\item Integrated existing \textbf{MLP UI/backend} into a \textbf{SageMaker workspace}: networking/IAM, \textbf{PostgreSQL state} and \textbf{FastAPI/Mangum on Lambda}. Cross-team platform at \textbf{internal deployment stage}.
-\item Built \textbf{SageMaker Job Submitter for MLP}: script/dependency packaging for \textbf{Processing, Training, HPO and Pipelines}; cut \textbf{new-task configuration/submission preparation from 7 days to 1 day (about 86\%)}.
-\item Developed \textbf{PagerDuty RAG assistant v2}, now \textbf{used internally and recognized in a company shout-out}; retrieves incident context and troubleshooting guidance for on-call engineers.
+\item Developed \textbf{PagerDuty RAG incident-response assistant v2}, retrieving incident context, troubleshooting guidance and resolution steps for on-call engineers; \textbf{now used internally}, following an award-winning hackathon prototype.
+\item Designed \textbf{cross-scale ensemble feature selection for cheque-fraud ML}, removing \textbf{77.2\% of input features} while retaining competitive evaluation performance; presented results to \textbf{60+ attendees}.
+\item Built \textbf{SageMaker Job Submitter} for \textbf{Processing, Training, HPO and Pipelines} jobs by packaging scripts and dependencies, cutting \textbf{new-task configuration/submission preparation from 7 days to 1 (about 86\%)}.
+\item Ranked candidate features with \textbf{PyTorch/CUDA-accelerated AUROC screening}, then used \textbf{Amazon Bedrock} to review whether the selected features were semantically plausible.
+\item Integrated an existing cross-team \textbf{ML training platform into SageMaker} (networking, IAM, \textbf{PostgreSQL} user state, \textbf{FastAPI on Lambda}); now at the \textbf{internal deployment stage}.
 \end{points}
 
 \position{AI Algorithm Intern (two placements)}{May 2024 -- Jan. 2025}
 \begin{points}
-\item Proposed \href{https://arxiv.org/abs/2503.04021}{\textbf{TextDoctor}}: structure-pyramid prediction and patch-pyramid diffusion for document/cheque inpainting; \textbf{8K on a 24GB RTX 3090}; \textbf{first-author manuscript submitted to EAAI}.
-\item Evaluated \textbf{7 document datasets} without dataset-specific fine-tuning. On FUNSD, TextDoctor (GSDM) achieved \textbf{55.38\% PaddleOCR word accuracy vs. 45.24\% for DocDiff (+10.14 percentage points)}.
-\item Ran \textbf{Python/PyTorch} experiments with \textbf{AWS, SLURM, CUDA and shell scripts}.
-\item Presented research after \textbf{both internship placements}: earlier talk about \textbf{40--60 attendees}; final talk \textbf{39 cross-functional attendees}.
+\item Proposed \href{https://arxiv.org/abs/2503.04021}{\textbf{TextDoctor}}, a patch-pyramid diffusion method for document and cheque inpainting; ran \textbf{8K-resolution experiments on a 24GB RTX 3090} with PyTorch, AWS and SLURM.
+\item Evaluated on \textbf{7 document datasets without dataset-specific fine-tuning}; on FUNSD, \textbf{55.38\% vs. DocDiff's 45.24\% PaddleOCR word accuracy}. First-author preprint, submitted to EAAI.
 \end{points}
 
 \company{Beaufort Solutions}{St. John's, NL, Canada}
 \position{AI Intern}{Jul. 2022 -- Nov. 2022}
 \begin{points}
-\item Led method design of \textbf{TEG}, a CLIP-based \textbf{few-shot adaptation} method for photo-book curation; introduced a text-embedding-guided classifier and auxiliary classification loss to improve learning from limited labels.
-\item Led collection of \textbf{Theme25: 35,655 images across 25 themes}; evaluated on Theme25, CIFAR100, and ImageNet. Research published in \href{https://doi.org/10.1117/1.JEI.33.1.013028}{\textbf{Journal of Electronic Imaging (2024)}}.
+\item Designed the data-collection pipeline and led construction of \href{https://github.com/YasuoFly/ThemeRecognition/blob/main/DATA_README.md}{\textbf{Theme25}}, an \textbf{image-theme dataset (35,655 annotated images, 25 themes)} with a fixed train/test split.
+\item Led design of \textbf{TEG}, a \textbf{CLIP-based few-shot classifier} guided by text embeddings, evaluated on Theme25, CIFAR100 and ImageNet; published in \href{https://doi.org/10.1117/1.JEI.33.1.013028}{\textbf{Journal of Electronic Imaging (2024)}}.
 \end{points}
 
 \company{Zhongkong Hanlian}{Hangzhou, China}
 \position{AI Algorithm Intern}{Dec. 2017 -- Aug. 2018}
 \begin{points}
-\item Designed \textbf{ResNet--DenseNet fusion} for vehicle-logo recognition; built Java annotation tools and a training/evaluation dataset; \textbf{deployed with Caffe for real-time inference at community security gates}.
+\item Built \textbf{annotation tools (Java) and a vehicle-logo dataset}; designed a \textbf{ResNet--DenseNet fusion} classifier (Python, C++) and \textbf{deployed Caffe models for real-time inference at community security gates}.
 \end{points}
 
 \newpage
 {\large\bfseries Wanglong Lu}\hfill{\small Research, Education \& Service}\par
 
-\cvsection{Selected Research Publications}
-\project{\href{https://doi.org/10.1109/TNNLS.2026.3707463}{UltraDiffEdit -- High-Resolution Generative Editing} {\small\normalfont[\href{https://github.com/LonglongaaaGo/UltraDiffEdit}{Code}]}}{First author; IEEE TNNLS 2026}
+\cvsection{Selected Research}
+\project{\href{https://doi.org/10.1109/TNNLS.2026.3707463}{UltraDiffEdit -- Ultrahigh-Resolution Image Editing} {\small\normalfont[\href{https://github.com/LonglongaaaGo/UltraDiffEdit}{Code \& data}]}}{First author; IEEE TNNLS 2026}
 \begin{points}
-\item Developed multi-patch encoding and global-local diffusion sampling for \textbf{tuning-free 8K editing on one RTX 3090}; tested SDXL/ControlNet; built \textbf{three benchmarks (1,188 images)}.
-\item \textbf{UHRSDEdit (4K--8K) crop-FID 7.45 vs. 18.76 for SDXL+bicubic (60.3\% lower)}.
+\item Developed \textbf{tuning-free 8K diffusion editing on one 24GB RTX 3090} via multi-patch encoding and global-local diffusion sampling; on UHRSDEdit (4K--8K), \textbf{crop-FID 7.45 vs. 18.76} for SDXL+bicubic.
+\item Built and publicly released \textbf{three editing benchmarks (1,188 images, 2K--8K)} and added 1024\,px crop versions of FID, LPIPS, U-IDS and CLIP score to measure high-resolution detail.
+\item Ran a \textbf{31-participant study} with two-sided binomial tests, 95\% confidence intervals and effect sizes.
+\end{points}
+
+\project{\href{https://doi.org/10.52202/085713-0664}{AdaMSS -- Parameter-Efficient Fine-Tuning (LLMs \& Vision)} {\small\normalfont[\href{https://github.com/jzheng20/AdaMSS}{Code}]}}{Second author; NeurIPS 2025}
+\begin{points}
+\item Co-developed \textbf{adaptive multi-subspace low-rank tuning}, \href{https://github.com/huggingface/peft/tree/main/examples/adamss_finetuning}{\textbf{integrated into Hugging Face PEFT}}. LLaMA 2-7B: \textbf{50.80\% GSM8K accuracy with 4M trainable parameters} vs. 49.05\% for full fine-tuning (6,738M).
+\item ViT-Large, \textbf{7 tasks, 5 seeds}: mean accuracy \textbf{90.13\% vs. LoRA's 85.40\%} with \textbf{241K vs. 1.57M average trainable parameters per epoch}.
 \end{points}
 
 \project{\href{https://arxiv.org/abs/2612.08487}{PLAID -- Few-Shot Signature \& Fingerprint Verification} {\small\normalfont[\href{https://github.com/LonglongaaaGo/PLAID}{Code}]}}{First author; arXiv preprint, Dec. 2026}
 \begin{points}
-\item \textbf{Training-free} Gaussian modeling of pretrained patch features; ViT-Base: \textbf{best AUROC among compared methods on all 8 benchmarks (0.997 on CEDAR)}; supports \textbf{16 pretrained backbones}.
+\item \textbf{Training-free} Gaussian modeling of pretrained patch features; with ViT-Base, \textbf{highest AUROC among compared methods on all 8 benchmarks (0.997 on CEDAR)}; supports \textbf{16 pretrained backbones}.
 \end{points}
 
-\project{\href{https://doi.org/10.1109/TVCG.2024.3434386}{FACEMUG -- Multimodal Local Facial Editing}}{First author; TVCG 2025 (online 2024)}
+\project{\href{https://doi.org/10.1109/TVCG.2024.3434386}{FACEMUG -- Multimodal Controllable Image Editing}}{First author; TVCG 2025 (online 2024)}
 \begin{points}
-\item Designed multimodal feature fusion and self-supervised latent warping for \textbf{six input modalities}: text, sketches, semantic maps, color maps, exemplars, and attribute labels.
-\item Received \textbf{77.88\% preference over Unite\&Conquer} in a \textbf{52-participant CelebA-HQ study} with sketch/semantic/text guidance; preserved unedited regions during local editing.
+\item Designed \textbf{multimodal feature fusion and self-supervised latent warping} for \textbf{six input controls}; \textbf{FFHQ FID 23.16 vs. 52.39} for Unite\&Conquer with matched sketch+semantic inputs.
+\item \textbf{52-participant study: 77.88\% of votes} over Unite\&Conquer; half of the FACEMUG examples also used masks.
 \end{points}
 
-\project{\href{https://doi.org/10.52202/085713-0664}{AdaMSS -- Parameter-Efficient Adaptation} {\small\normalfont[\href{https://github.com/jzheng20/AdaMSS}{Code}]}}{Second author; NeurIPS 2025}
+\project{\href{https://doi.org/10.1016/j.patcog.2024.111312}{Visual Style Prompt Learning -- Face Restoration} {\small\normalfont[\href{https://github.com/LonglongaaaGo/VSPBFR}{Code}]}}{First author; Pattern Recognition 2025}
 \begin{points}
-\item Co-developed adaptive multi-subspace tuning; ViT-Large averaged \textbf{90.13\% vs. LoRA's 85.40\% (+4.73 percentage points)} on \textbf{7 tasks} with \textbf{15.4\% of LoRA's trainable parameters}. \href{https://github.com/huggingface/peft/tree/main/examples/adamss_finetuning}{\textbf{In Hugging Face PEFT}}.
+\item Trained a diffusion-prompted restoration model on \textbf{70,000 FFHQ images at 512\,$\times$\,512}; \textbf{WebPhoto-Test FID 74.25 vs. CodeFormer's 83.17}; \textbf{12.3 FPS} with four denoising steps.
+\item Checked the benefit to \textbf{downstream models}: on CelebA-Test, FAN landmark error (NME) fell from \textbf{6.08\% to 2.43\%} and HSEmotion agreement rose from \textbf{79.73\% to 86.03\%}, against clean-image predictions.
 \end{points}
 
 \project{\href{https://doi.org/10.1109/TCSVT.2026.3720433}{DocPure -- Unified Document Restoration} {\small\normalfont[\href{https://github.com/LingmingSSS/DocPure}{Code}]}}{Co-first author; IEEE TCSVT 2026}
 \begin{points}
-\item Co-developed degradation-aware structure extraction and wavelet modulation; tested \textbf{one prompt-free model on 12 datasets} for deblurring, denoising, compression artifacts, and deshadowing.
-\item On TDD deblurring, achieved \textbf{32.55 dB PSNR vs. DocRes's 28.34 dB (+4.21 dB)} and \textbf{61.27\% PaddleOCR word accuracy vs. 55.66\% (+5.61 percentage points)}.
+\item Tested \textbf{one prompt-free model on 12 datasets across 4 tasks}; on TDD deblurring vs. DocRes, \textbf{OCR word accuracy 61.27\% vs. 55.66\%} and \textbf{PSNR 32.55 vs. 28.34 dB}.
 \end{points}
 
-\project{\href{https://doi.org/10.26599/CVM.2025.9450408}{GRIG -- Data-Efficient Image Inpainting} {\small\normalfont[\href{https://github.com/LonglongaaaGo/GRIG_few_shot_inpainting}{Code}]}}{First author; CVM 2025}
+\project{\href{https://doi.org/10.26599/CVM.2025.9450408}{GRIG -- Data-Efficient Image Inpainting}}{First author; Computational Visual Media 2025}
 \begin{points}
-\item Designed CNN--Transformer residual inpainting; author-manuscript evaluation on \textbf{10 datasets (18--750 training images)}: \textbf{3.70--26.48\% lower FID vs. next-best baselines at 50--60\% masking}.
+\item Designed \textbf{CNN--Transformer residual inpainting} for small training sets; on \textbf{10 datasets (18--750 training images)}, \textbf{3.70--26.48\% lower FID} than each dataset's next-best baseline at 50--60\% masking.
 \end{points}
-
-\project{\href{https://doi.org/10.1016/j.patcog.2024.111312}{Visual Style Prompt Learning} {\small\normalfont[\href{https://github.com/LonglongaaaGo/VSPBFR}{Code}]}}{First author; Pattern Recognition 2025}
-\begin{points}
-\item Developed latent-diffusion style prompts and style-modulated aggregation: \textbf{four denoising steps}, \textbf{12.3 FPS at 512\,$\times$\,512 (RTX 3080 Ti)}; \textbf{WebPhoto-Test FID 74.25 vs. CodeFormer's 83.17 (10.7\% lower)}.
-\item Evaluated downstream tasks on \textbf{CelebA-Test}: \textbf{FAN landmark NME 6.08\% to 2.43\%}; \textbf{HSEmotion agreement with clean-image predictions 79.73\% to 86.03\%}, using clean-image model outputs as references.
-\end{points}
-Corresponding author, \href{https://doi.org/10.1016/j.neucom.2026.135866}{\textbf{CMRC}}: zero-shot anomaly detection on \textbf{15 benchmarks} (Neurocomputing, online 2026).\par
-{\small Full publication record: \href{https://scholar.google.com/citations?user=TuxCf4UAAAAJ}{Google Scholar} and \href{https://longlongaaago.github.io/publications/}{publication portfolio}.}
 
 \cvsection{Education}
 \textbf{Ph.D., Computer Science} -- Memorial University of Newfoundland, Canada \hfill 2021--2025\par
 \textbf{M.Eng., Computer Software and Theory} -- Wenzhou University, China \hfill 2018--2021\par
 \textbf{B.Eng., Digital Media Technology} -- Communication University of Zhejiang, China \hfill 2014--2018
 
-\cvsection{Selected Recognition \& Service}
-Outstanding Research Award (Ph.D., Memorial, 2023). \textbf{Five granted Chinese invention patents as co-inventor}; assignee at grant: Wenzhou University.\par
-Mentored \textbf{12 master's and Ph.D. students} in generative vision and applied ML, supporting method design, experimental evaluation and paper writing; related work led to peer-reviewed publications.\par
-Teaching assistant in Data Structures and Algorithms (2021) and Introduction to Machine Learning (2024).\par
-{\raggedright Invited reviewer for \textbf{IEEE TPAMI, TIP, TMM, TCSVT, JBHI and SPL}; \textbf{Pattern Recognition}, EAAI, JVCI, Knowledge-Based Systems, Neurocomputing, Applied Soft Computing, Scientific Reports, Displays; ECCV 2026.\par}
-Presented feature-selection research to \textbf{60+ attendees} (2026); invited speaker, IEEE Newfoundland and Labrador Section AGM (2026); guest lecturer on deep generative models, Memorial University (2025).
+\cvsection{Leadership, Service \& Awards}
+Author of \href{https://longlongaaago.github.io/book/from-the-first-token/}{\textbf{From the First Token: Building Language Models from Scratch}}, a free book with 70 exercises.\par
+Mentored \textbf{12 students} in research and applied ML, supporting model design, experiments and writing; related work led to peer-reviewed publications. Nasdaq student projects include \textbf{synthetic financial transactions}, \textbf{cheque-OCR quality assessment} and \textbf{GNNs for crime-ring detection}.\par
+Other papers: exemplar-guided facial inpainting (first author, Neurocomputing 2025); \textbf{EchoSR} (Information Fusion 2026) and \href{https://doi.org/10.1016/j.neucom.2026.135866}{\textbf{CMRC}}, zero-shot anomaly detection (Neurocomputing, online 2026), corresponding author of both.\par
+Invited reviewer for \textbf{IEEE TPAMI, TIP, TMM, TCSVT and JBHI}; Pattern Recognition; ECCV 2026.\par
+Outstanding Research Award (Ph.D., Memorial, 2023); Mitacs Accelerate Award (2022). \textbf{Five granted Chinese invention patents as co-inventor}.\par
+Teaching assistant, Data Structures \& Algorithms and Intro to ML. Invited speaker, \textbf{IEEE NL Section AGM} (2026).
 \end{document}
