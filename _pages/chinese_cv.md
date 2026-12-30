@@ -29,7 +29,7 @@ redirect_from:
 <div style="text-align: justify">
 卢望龙现担任加拿大纳斯达克人工智能/分析领域高级数据科学家。2021年获温州大学计算机工学硕士学位，2025年获纽芬兰纪念大学计算机博士学位，研究方向为模式识别、图像编辑与重建、参数高效微调以及可扩展多模态/生成式 AI 系统。
 累计形成{{ site.data.research_profile.publication_total }}篇学术论文成果（本人确认的总体数量），其中6篇为已发表第一作者论文，DocPure 为共同第一作者论文，EchoSR 与 CMRC 为通讯作者论文；作为共同发明人获{{ site.data.patents.patents | size }}项中国发明专利授权，授权时专利权人为温州大学。
-同时担任IEEE TPAMI、TMM、TIP、TCSVT、JBHI、Pattern Recognition、Applied Soft Computing、EAAI、Scientific Reports、Neurocomputing、KBS、JVCI、Displays等国际期刊和会议的审稿人。</div>
+同时担任CVPR、IEEE TPAMI、TNNLS、TMM、TIP、TCSVT、JBHI、Pattern Recognition、Applied Soft Computing、EAAI、Scientific Reports、Neurocomputing、KBS、JVCI、Displays等国际期刊和会议的审稿人。</div>
 
 教育背景
 ======
@@ -127,7 +127,7 @@ St. John's，NL，加拿大
 
 学术服务
 ======
-受邀担任 **IEEE TPAMI、TIP、TMM、TCSVT、SPL**、[**IEEE Journal of Biomedical and Health Informatics（JBHI）**](https://www.embs.org/jbhi/articles/jbhi/)、**Pattern Recognition**、**Engineering Applications of Artificial Intelligence（EAAI）**、Knowledge-Based Systems、Neurocomputing、Applied Soft Computing、Scientific Reports、The Visual Computer 及 ECCV 2026 的审稿人。
+受邀担任 **IEEE TPAMI、TNNLS、TIP、TMM、TCSVT、SPL**、[**IEEE Journal of Biomedical and Health Informatics（JBHI）**](https://www.embs.org/jbhi/articles/jbhi/)、**Pattern Recognition**、**Engineering Applications of Artificial Intelligence（EAAI）**、Knowledge-Based Systems、Neurocomputing、Applied Soft Computing、Scientific Reports、The Visual Computer、CVPR 及 ECCV 2026 的审稿人。
 
 
 <!-- Talks

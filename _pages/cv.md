@@ -130,7 +130,7 @@ Teaching and mentorship
 
 Academic service
 ======
-Invited reviewer for **IEEE TPAMI, TIP, TMM, TCSVT, SPL**, [**IEEE Journal of Biomedical and Health Informatics (JBHI)**](https://www.embs.org/jbhi/articles/jbhi/), **Pattern Recognition**, **Engineering Applications of Artificial Intelligence (EAAI)**, Knowledge-Based Systems, Neurocomputing, Applied Soft Computing, Scientific Reports, The Visual Computer, and ECCV 2026.
+Invited reviewer for **IEEE TPAMI, TNNLS, TIP, TMM, TCSVT, SPL**, [**IEEE Journal of Biomedical and Health Informatics (JBHI)**](https://www.embs.org/jbhi/articles/jbhi/), **Pattern Recognition**, **Engineering Applications of Artificial Intelligence (EAAI)**, Knowledge-Based Systems, Neurocomputing, Applied Soft Computing, Scientific Reports, The Visual Computer, CVPR, and ECCV 2026.
 
 
 <!-- Talks
