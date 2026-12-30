@@ -10,8 +10,8 @@
     en:
       url: /files/books/from-the-first-token/From-the-First-Token-English.pdf
       pages: 651
-      sha256: 53559b020b9858b986cf191a8db01a763f564f89421ff3cd43e1fd3bd59d67c1
+      sha256: 9db6ef143782499dbf2dfd2a7b77a7e37503058aeaaac3fd17ac99c1cc27fe86
     zh:
       url: /files/books/from-the-first-token/From-the-First-Token-Chinese.pdf
       pages: 598
-      sha256: 3e394cf2ad429be708c6737b2516e855e76b844a061a36bfc6f6d413a5cd1cd2
+      sha256: a5dd0ac87acb60a1167e2509c2082f8f6fadddb7e05fdebe0b7482b3cef64eed
