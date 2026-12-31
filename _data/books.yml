@@ -4,6 +4,7 @@
   year: 2026
   access: Free reading edition
   url: /book/from-the-first-token/
+  support_url: https://leanpub.com/from-the-first-token
   description: Start with text and token IDs, then work through prediction, gradients, attention and training. The book includes 70 exercises, runnable examples and
     teaching data.
   pdfs:

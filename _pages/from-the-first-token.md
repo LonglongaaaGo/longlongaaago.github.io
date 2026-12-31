@@ -19,7 +19,7 @@ First public reading edition
 
 Follow a language model from text and token IDs through predictions, loss, gradients, attention, training and generation. The book develops each idea with formulas, small worked examples, illustrations and guided implementation exercises.
 
-The electronic reading editions are free.
+The electronic reading editions are free. If the book helps you and you would like to support it, the English edition is also on **[Leanpub](https://leanpub.com/from-the-first-token)**, where you choose the price.
 
 <details lang="en">
 <summary>A note to the reader</summary>
@@ -90,7 +90,7 @@ Read a worked example, trace its intermediate values, then implement the matchin
 
 ## 简体中文读者
 
-《从第一个 Token 开始：从零构建语言模型》共十章、71 节。在上方阅读区选择“简体中文”即可在线阅读，也可以[下载中文 PDF](https://github.com/LonglongaaaGo/from-the-first-token/releases/download/v0.2.4-teaching.1/From-the-First-Token-Chinese.pdf)保存，再按[中文运行说明](https://github.com/LonglongaaaGo/from-the-first-token/blob/main/README.zh-CN.md)使用配套代码。[中文书稿源文件](https://github.com/LonglongaaaGo/from-the-first-token/blob/main/book/zh-CN/manuscript.md)也可下载。
+《从第一个 Token 开始：从零构建语言模型》共十章、71 节。在上方阅读区选择“简体中文”即可在线阅读，也可以[下载中文 PDF](https://github.com/LonglongaaaGo/from-the-first-token/releases/download/v0.2.4-teaching.1/From-the-First-Token-Chinese.pdf)保存，再按[中文运行说明](https://github.com/LonglongaaaGo/from-the-first-token/blob/main/README.zh-CN.md)使用配套代码。[中文书稿源文件](https://github.com/LonglongaaaGo/from-the-first-token/blob/main/book/zh-CN/manuscript.md)也可下载。如果这本书对你有帮助，愿意支持后续更新，可以在 [Leanpub](https://leanpub.com/from-the-first-token) 获取英文版，价格由你决定。
 
 70 个编号练习保留核心待办（TODO），由读者动手实现。另附可直接运行的字符二元语言模型（character bigram language model）示例和对应合成数据，演示从数据到训练、评估与生成的流程。该小型示例只使用一个字符的上下文。
 
