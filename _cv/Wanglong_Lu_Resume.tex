@@ -39,11 +39,11 @@ St. John's, NL, Canada \textbar\ \href{mailto:lwlxhl@gmail.com}{lwlxhl@gmail.com
 \href{https://scholar.google.com/citations?user=TuxCf4UAAAAJ}{Google Scholar}
 
 \cvsection{Profile}
-Applied scientist with a Ph.D. in Computer Science, working on \textbf{multimodal and generative AI}, \textbf{high-resolution vision} and \textbf{efficient model adaptation}. As a Senior Data Scientist at Nasdaq, I build \textbf{production ML systems for financial applications}, including a \textbf{RAG assistant now used internally}. My research includes \textbf{six published first-author papers} (IEEE TNNLS, IEEE TVCG, Pattern Recognition), a \textbf{NeurIPS 2025} fine-tuning method integrated into \textbf{Hugging Face PEFT}, and public code and datasets.
+Applied scientist with a Ph.D. in Computer Science and \textbf{8+ years of ML research and engineering} across graduate research and industry, working on \textbf{multimodal and generative AI}, \textbf{high-resolution vision} and \textbf{efficient model adaptation}. As a Senior Data Scientist at Nasdaq, I build \textbf{production ML systems for financial applications} and own the design of an \textbf{Amazon Bedrock AI assistant} for the ML training platform. My research includes \textbf{six published first-author papers} (IEEE TNNLS, IEEE TVCG, Pattern Recognition), a \textbf{NeurIPS 2025} fine-tuning method integrated into \textbf{Hugging Face PEFT}, and public code and datasets.
 
 \cvsection{Technical Skills}
-\textbf{Machine Learning:} PyTorch, Hugging Face Transformers/PEFT, fine-tuning (LLaMA 2, ViT), few-shot classification, CNNs, ensemble feature selection.\par
-\textbf{Generative \& Multimodal AI:} latent diffusion (SDXL, ControlNet), GANs, CLIP/BLIP-2, image editing, inpainting and restoration, RAG, Amazon Bedrock.\par
+\textbf{Machine Learning:} deep learning in PyTorch and TensorFlow, XGBoost, Hugging Face Transformers/PEFT, fine-tuning (LLaMA 2, ViT), CNNs, object detection and segmentation, few-shot classification, feature selection.\par
+\textbf{Generative \& Multimodal AI:} latent diffusion (SDXL, ControlNet), GANs, CLIP/BLIP-2, image editing, inpainting and restoration, RAG, LLM tool use, Amazon Bedrock.\par
 \textbf{Evaluation:} benchmark and dataset construction, AUROC, FID, LPIPS, PSNR/SSIM, OCR word accuracy, multi-seed and cross-dataset tests, user studies with significance testing.\par
 \textbf{Software \& Cloud:} Python, SQL, C++, Bash, Git; AWS (SageMaker, S3, Lambda, IAM), FastAPI, PostgreSQL, Docker; CUDA, SLURM.
 
@@ -51,11 +51,13 @@ Applied scientist with a Ph.D. in Computer Science, working on \textbf{multimoda
 \company{Nasdaq}{St. John's, NL, Canada}
 \position{Senior Data Scientist, AI/Analytics}{Mar. 2025 -- Present}
 \begin{points}
-\item Developed \textbf{PagerDuty RAG incident-response assistant v2}, retrieving incident context, troubleshooting guidance and resolution steps for on-call engineers; \textbf{now used internally}, following an award-winning hackathon prototype.
+\item Own design and development of an \textbf{Amazon Bedrock AI assistant for the ML training platform}, with \textbf{tool access to S3} to give teams, managers and stakeholders fast explanations, recommendations and data lookup.
+\item Trained an \textbf{XGBoost fraud-detection model} with the team, now \textbf{live in a customer-facing product}.
 \item Designed \textbf{cross-scale ensemble feature selection for cheque-fraud ML}, removing \textbf{77.2\% of input features} while retaining competitive evaluation performance; presented results to \textbf{60+ attendees}.
 \item Built \textbf{SageMaker Job Submitter} for \textbf{Processing, Training, HPO and Pipelines} jobs by packaging scripts and dependencies, cutting \textbf{new-task configuration/submission preparation from 7 days to 1 (about 86\%)}.
-\item Ranked candidate features with \textbf{PyTorch/CUDA-accelerated AUROC screening}, then used \textbf{Amazon Bedrock} to review whether the selected features were semantically plausible.
-\item Integrated an existing cross-team \textbf{ML training platform into SageMaker} (networking, IAM, \textbf{PostgreSQL} user state, \textbf{FastAPI on Lambda}); now at the \textbf{internal deployment stage}.
+\item Ranked features with \textbf{PyTorch/CUDA-accelerated AUROC screening} and \textbf{Amazon Bedrock} semantic review.
+\item Integrated a cross-team \textbf{ML training platform into SageMaker}: networking, IAM, PostgreSQL, FastAPI/Lambda.
+\item Built the \textbf{first version of PagerBuddy}, a hackathon project with \textbf{RAG retrieval} of incident context.
 \end{points}
 
 \position{AI Algorithm Intern (two placements)}{May 2024 -- Jan. 2025}
@@ -102,18 +104,18 @@ Applied scientist with a Ph.D. in Computer Science, working on \textbf{multimoda
 \project{\href{https://doi.org/10.1109/TVCG.2024.3434386}{FACEMUG -- Multimodal Controllable Image Editing}}{First author; TVCG 2025 (online 2024)}
 \begin{points}
 \item Designed \textbf{multimodal feature fusion and self-supervised latent warping} for \textbf{six input controls}; \textbf{FFHQ FID 23.16 vs. 52.39} for Unite\&Conquer with matched sketch+semantic inputs.
-\item \textbf{52-participant study: 77.88\% of votes} over Unite\&Conquer; half of the FACEMUG examples also used masks.
+\item \textbf{52-participant study: 77.88\% of votes} over Unite\&Conquer, with mask guidance in half of FACEMUG's examples.
 \end{points}
 
 \project{\href{https://doi.org/10.1016/j.patcog.2024.111312}{Visual Style Prompt Learning -- Face Restoration} {\small\normalfont[\href{https://github.com/LonglongaaaGo/VSPBFR}{Code}]}}{First author; Pattern Recognition 2025}
 \begin{points}
 \item Trained a diffusion-prompted restoration model on \textbf{70,000 FFHQ images at 512\,$\times$\,512}; \textbf{WebPhoto-Test FID 74.25 vs. CodeFormer's 83.17}; \textbf{12.3 FPS} with four denoising steps.
-\item Checked the benefit to \textbf{downstream models}: on CelebA-Test, FAN landmark error (NME) fell from \textbf{6.08\% to 2.43\%} and HSEmotion agreement rose from \textbf{79.73\% to 86.03\%}, against clean-image predictions.
+\item Improved \textbf{downstream model results}: on CelebA-Test, FAN landmark error (NME) fell from \textbf{6.08\% to 2.43\%} and HSEmotion agreement rose from \textbf{79.73\% to 86.03\%}, against clean-image predictions.
 \end{points}
 
 \project{\href{https://doi.org/10.1109/TCSVT.2026.3720433}{DocPure -- Unified Document Restoration} {\small\normalfont[\href{https://github.com/LingmingSSS/DocPure}{Code}]}}{Co-first author; IEEE TCSVT 2026}
 \begin{points}
-\item Tested \textbf{one prompt-free model on 12 datasets across 4 tasks}; on TDD deblurring vs. DocRes, \textbf{OCR word accuracy 61.27\% vs. 55.66\%} and \textbf{PSNR 32.55 vs. 28.34 dB}.
+\item Co-developed \textbf{one prompt-free model for 4 tasks, validated on 12 datasets}; on TDD deblurring vs. DocRes, \textbf{OCR word accuracy 61.27\% vs. 55.66\%} and \textbf{PSNR 32.55 vs. 28.34 dB}.
 \end{points}
 
 \project{\href{https://doi.org/10.26599/CVM.2025.9450408}{GRIG -- Data-Efficient Image Inpainting}}{First author; Computational Visual Media 2025}

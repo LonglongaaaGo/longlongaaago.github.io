@@ -923,7 +923,7 @@ redirect_from:
       <h2 class="wl-headline">Applied multimodal intelligence for generative vision and production AI systems.</h2>
       <p class="wl-lead">I develop multimodal and generative AI methods for high-resolution visual computing, efficient model adaptation, and reliable real-world deployment.</p>
       <p class="wl-lead">At Nasdaq, I build production machine learning systems for financial applications. My research spans generative image editing, restoration, super-resolution, multimodal learning, and parameter-efficient fine-tuning.</p>
-      <p>My research output includes {{ site.data.research_profile.publication_total }} scholarly works overall (author-reported total), with {{ site.data.research_profile.published_first_author }} published first-author papers, co-first-authored DocPure, and corresponding-authored EchoSR and CMRC. I am also a co-inventor on {{ site.data.patents.patents | size }} granted Chinese invention patents assigned to Wenzhou University at grant.</p>
+      <p>My research output includes {{ site.data.research_profile.publication_total }} scholarly works overall, with {{ site.data.research_profile.published_first_author }} published first-author papers, co-first-authored DocPure, and corresponding-authored EchoSR and CMRC. I am also a co-inventor on {{ site.data.patents.patents | size }} granted Chinese invention patents assigned to Wenzhou University at grant.</p>
       <div class="wl-focus" aria-label="Research focus">
         <span class="wl-chip">Multimodal Intelligence</span>
         <span class="wl-chip is-blue">Generative AI</span>

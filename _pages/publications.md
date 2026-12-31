@@ -149,7 +149,7 @@ hide_title: true
 <div class="wl-page-hero">
   <p class="wl-page-kicker">// publications</p>
   <h1>Research Publications</h1>
-  <p>{{ site.data.research_profile.publication_total }} scholarly works overall (author-reported total), spanning generative vision, restoration, editing, recognition, and applied machine learning.</p>
+  <p>{{ site.data.research_profile.publication_total }} scholarly works overall, spanning generative vision, restoration, editing, recognition, and applied machine learning.</p>
   <p>Counts below reflect linked catalogue records, including preprints and a dissertation, not the complete accepted-paper total. Citation metrics are maintained on Google Scholar.</p>
   <a class="wl-page-hero-button" href="https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=TuxCf4UAAAAJ"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Google Scholar</a>
 </div>

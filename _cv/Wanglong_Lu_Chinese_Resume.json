@@ -14,21 +14,22 @@
   "pages": [
     [
       {"kind": "section", "text": "个人优势"},
-      {"kind": "paragraph", "text": "计算机科学博士，现任 <b>Nasdaq 高级数据科学家</b>。累计形成 <b>30 篇学术论文成果</b>（本人确认），含 <b>6 篇已发表第一作者论文</b>：IEEE TNNLS / TVCG 等；共同第一作者 DocPure（TCSVT）、通讯作者 EchoSR。参与 NeurIPS 研究，方法已集成 <b>Hugging Face PEFT</b>。累计指导 <b>12 名硕士、博士研究生</b>，相关工作已形成高水平学术论文成果。"},
+      {"kind": "paragraph", "text": "计算机科学博士，现任 <b>Nasdaq 高级数据科学家</b>。累计形成 <b>30 篇学术论文成果</b>，含 <b>6 篇已发表第一作者论文</b>：IEEE TNNLS / TVCG 等；共同第一作者 DocPure（TCSVT）、通讯作者 EchoSR。参与 NeurIPS 研究，方法已集成 <b>Hugging Face PEFT</b>。累计指导 <b>12 名硕士、博士研究生</b>，相关工作已形成高水平学术论文成果。"},
       {"kind": "section", "text": "教育背景"},
       {"kind": "entry", "title": "纽芬兰纪念大学（加拿大） | 计算机科学博士", "detail": "2021 - 2025"},
       {"kind": "entry", "title": "温州大学 | 计算机软件与理论 · 工学硕士", "detail": "2018 - 2021"},
       {"kind": "entry", "title": "浙江传媒学院 | 数字媒体技术 · 工学学士", "detail": "2014 - 2018"},
       {"kind": "section", "text": "核心技能"},
-      {"kind": "paragraph", "text": "<b>算法：</b>扩散模型、Transformer、多模态融合、少样本学习、PEFT / LoRA、特征选择、RAG。<br/><b>开发：</b>Python、PyTorch、CUDA、SQL、Git、Bash、C++；FastAPI、Mangum、PostgreSQL。<br/><b>计算与部署：</b>AWS SageMaker、Bedrock、Lambda、S3、Docker、SLURM；Hugging Face。"},
+      {"kind": "paragraph", "text": "<b>算法：</b>扩散模型、Transformer、多模态融合、少样本学习、PEFT / LoRA、XGBoost、特征选择、RAG。<br/><b>开发：</b>Python、PyTorch、CUDA、SQL、Git、Bash、C++；FastAPI、Mangum、PostgreSQL。<br/><b>计算与部署：</b>AWS SageMaker、Bedrock、Lambda、S3、Docker、SLURM；Hugging Face。"},
       {"kind": "section", "text": "工作经历"},
       {"kind": "entry", "title": "Nasdaq | 高级数据科学家（AI/Analytics）", "detail": "2025.03 - 至今"},
       {"kind": "bullets", "items": [
         "<b>特征选择：</b>设计跨尺度集成算法，在支票欺诈机器学习（CFML）评估中移除 <b>77.2% 输入特征</b>，保持有竞争力的性能；向 <b>60 余人</b>汇报成果。",
         "<b>特征工程：</b>以特征与标签之间的 <b>AUROC</b> 筛选有效特征，使用 <b>PyTorch / CUDA</b> 加速计算；结合 <b>Amazon Bedrock</b> 检查候选特征的语义合理性。",
-        "<b>开发提效：</b>为 MLP 构建 <b>SageMaker Job Submitter</b>，打包脚本及依赖，支持 Processing、Training、调参及 Pipelines；<b>新任务配置与提交准备周期从 7 天降至 1 天，减少约 86%</b>，非训练耗时。",
-        "<b>RAG 应用：</b>开发 <b>PagerDuty 故障响应助手 v2</b>，根据事件上下文检索排查指南与解决步骤；<b>已投入公司内部使用，并获公司内部公开表扬</b>。",
-        "<b>平台集成：</b>完成跨团队 MLP 平台的应用部署与集成，将既有 UI / 后端接入 <b>SageMaker workspace</b>；配置网络 / IAM、<b>PostgreSQL</b> 用户状态及 <b>FastAPI + Mangum / Lambda</b> 服务。整体处于<b>内部部署阶段</b>。",
+        "<b>开发提效：</b>为 MLP 构建 <b>SageMaker Job Submitter</b>，打包脚本及依赖，支持 Processing、Training、调参及 Pipelines；<b>新任务配置与提交准备周期从 7 天降至 1 天，减少约 86%</b>。",
+        "<b>AI assistant：</b>负责 ML 训练平台 AI assistant 的设计与开发，基于 <b>Amazon Bedrock</b>，可直接读取 <b>S3</b> 数据，为团队、经理及相关人员提供解释、建议和资料查询；另开发黑客松项目 <b>PagerBuddy</b> 第一版及其 <b>RAG 检索</b>。",
+        "<b>欺诈检测：</b>与团队共同训练 <b>XGBoost</b> 欺诈检测模型，<b>已在面向客户的产品中上线</b>。",
+        "<b>平台集成：</b>完成跨团队 MLP 平台的应用部署与集成，将既有 UI / 后端接入 <b>SageMaker workspace</b>；配置网络 / IAM、<b>PostgreSQL</b> 用户状态及 <b>FastAPI + Mangum / Lambda</b> 服务。",
         "<b>研究指导：</b>指导支票 OCR 感知质量评估、输入载荷检查、GNN 犯罪团伙检测及金融时序数据生成；后者形成 <a href='https://doi.org/10.21203/rs.3.rs-7624993/v1'><b>StDDPM 已投稿稿件</b></a>。"
       ]},
       {"kind": "entry", "title": "Nasdaq | AI 算法实习生（两段实习）", "detail": "2024.05 - 2025.01"},

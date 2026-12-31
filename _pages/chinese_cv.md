@@ -28,7 +28,7 @@ redirect_from:
 
 <div style="text-align: justify">
 卢望龙现担任加拿大纳斯达克人工智能/分析领域高级数据科学家。2021年获温州大学计算机工学硕士学位，2025年获纽芬兰纪念大学计算机博士学位，研究方向为模式识别、图像编辑与重建、参数高效微调以及可扩展多模态/生成式 AI 系统。
-累计形成{{ site.data.research_profile.publication_total }}篇学术论文成果（本人确认的总体数量），其中6篇为已发表第一作者论文，DocPure 为共同第一作者论文，EchoSR 与 CMRC 为通讯作者论文；作为共同发明人获{{ site.data.patents.patents | size }}项中国发明专利授权，授权时专利权人为温州大学。
+累计形成{{ site.data.research_profile.publication_total }}篇学术论文成果，其中6篇为已发表第一作者论文，DocPure 为共同第一作者论文，EchoSR 与 CMRC 为通讯作者论文；作为共同发明人获{{ site.data.patents.patents | size }}项中国发明专利授权，授权时专利权人为温州大学。
 同时担任CVPR、IEEE TPAMI、TNNLS、TMM、TIP、TCSVT、JBHI、Pattern Recognition、Applied Soft Computing、EAAI、Scientific Reports、Neurocomputing、KBS、JVCI、Displays等国际期刊和会议的审稿人。</div>
 
 教育背景
@@ -77,10 +77,12 @@ St. John's，NL，加拿大
 * 设计跨尺度集成特征选择算法，在支票欺诈机器学习（CFML）数据上移除 77.2% 的输入特征并保持有竞争力的性能，向 60 余人分享成果。
 * 完成跨团队共建的内部 ML 训练平台 **MLP** 的应用部署与集成，将既有 UI/后端原型接入 **SageMaker workspace**，配置网络连接和 IAM 角色。
 * 使用 PostgreSQL 持久化用户使用状态，通过 FastAPI + Mangum 将服务部署至 AWS Lambda。
-* MLP 当前处于**内部部署阶段**，跨团队整体范围包括数据采集、预处理、分布式训练、特征选择、模型评估及可审计模型登记；本人贡献为应用部署、集成与作业提交工具，而非独立开发整个平台。
-* 为 MLP 开发 **SageMaker Job Submitter**，自动打包脚本及依赖，支持 Processing、Training、Hyperparameter Tuning 及 Pipelines。将**新任务配置与提交准备周期从 7 天缩短至 1 天，减少约 86%**；该指标并非模型训练耗时。
+* MLP 的跨团队整体范围包括数据采集、预处理、分布式训练、特征选择、模型评估及可审计模型登记；本人负责**应用部署、集成、作业提交工具与 AI assistant**。
+* 为 MLP 开发 **SageMaker Job Submitter**，自动打包脚本及依赖，支持 Processing、Training、Hyperparameter Tuning 及 Pipelines。将**新任务配置与提交准备周期从 7 天缩短至 1 天，减少约 86%**。
 * 设计**特征工程流程**，使用**特征与标签之间的 AUROC** 筛选有信息量的特征，通过 **PyTorch/CUDA 加速计算**；进一步使用 **Amazon Bedrock** 检查候选特征是否具有合理的语义，结合统计信号与业务含义进行判断。
-* 基于公司 GenAI 平台，将内部 hackathon 原型推进为 **PagerDuty RAG 故障响应助手 v2**，**现已投入公司内部使用，并获得公司内部 shout-out 认可**；根据故障上下文检索排查指南及解决步骤，辅助值班工程师定位问题。
+* 负责 ML 训练平台 **AI assistant** 的设计与开发：基于 **Amazon Bedrock**，可直接列出和读取 **S3** 数据，为内部团队、经理及相关人员提供解释、建议和资料查询。
+* 与团队共同训练 **XGBoost 欺诈检测模型**，**已在面向客户的产品中上线**。
+* 开发黑客松项目 **PagerBuddy** 的第一版及其 **RAG 检索**，根据事件上下文查找相关资料。
 * 指导**支票 OCR 图像质量评估与文本提取**研究，找到一组与人类感知一致、具有潜力的图像质量指标；学生已完成研究汇报。
 * 指导**时序表格数据生成**研究，形成 **StDDPM 已投稿稿件**，并发布 Research Square 预印本。该方法结合 Student-t 扩散与 LSTM，在 **106 万条捷克银行交易记录、4,500 个账户**上开展评估 [[论文]](https://doi.org/10.21203/rs.3.rs-7624993/v1) [[代码]](https://github.com/OmidTarkhaneh/StDDPM)。
 * 自 **2026 年 6 月**起指导 **work-term 学生 Seeam**，开展**输入载荷检查工具（input payload checker）**项目；自 **2026 年 9 月**起指导 **Mitacs 学生 Daniel**，开展**基于图神经网络（GNN）的犯罪团伙检测**研究。

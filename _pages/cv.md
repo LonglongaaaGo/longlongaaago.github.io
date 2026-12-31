@@ -26,7 +26,7 @@ redirect_from:
 
 <!-- <div style="text-align: justify"> -->
 Wanglong Lu currently serves as a **Senior Data Scientist** in AI/Analytics at Nasdaq, Canada, and is based in **St. John's, NL, Canada**.
-His research output totals **{{ site.data.research_profile.publication_total }} scholarly works** (author-reported), including **{{ site.data.research_profile.published_first_author }} published first-author papers**, co-first-authored DocPure, and corresponding-authored EchoSR and CMRC. The linked catalogue below includes preprints and a dissertation and is not the complete accepted-paper count.
+His research output totals **{{ site.data.research_profile.publication_total }} scholarly works**, including **{{ site.data.research_profile.published_first_author }} published first-author papers**, co-first-authored DocPure, and corresponding-authored EchoSR and CMRC. The linked catalogue below includes preprints and a dissertation and is not the complete accepted-paper count.
 <!-- He also holds positions as an **Adjunct Supervisor** for PhD and Master's students at Memorial University of Newfoundland and Wenzhou University, working in close collaboration with Prof. Xianta Jiang and Prof. Hanli Zhao.  </div> -->
 
 <!-- I am a Ph.D. student at Ubiquitous Computing and Machine Learning Research Lab ([UCML](https://sites.google.com/view/ucmi/home)), Memorial University of Newfoundland. -->
@@ -77,10 +77,12 @@ St. John's, NL, Canada
 * Designed cross-scale ensemble feature selection, removing 77.2% of input features while retaining competitive performance on cheque-fraud ML (CFML) data; presented the work to 60+ attendees.
 * Delivered **internal deployment and integration of MLP**, a cross-team ML training platform, by bringing its existing UI/backend prototype into a **SageMaker workspace**, configuring network connectivity and IAM roles.
 * Implemented PostgreSQL-backed user-state persistence and deployed FastAPI services to AWS Lambda using Mangum.
-* MLP is at the **internal deployment stage**. Its cross-team scope includes data ingestion, preprocessing, distributed training, feature selection, evaluation, and an auditable model registry; my contribution is application deployment, integration, and job-submission tooling, not sole ownership of the platform.
-* Built **SageMaker Job Submitter as part of MLP**, packaging scripts and dependencies for SageMaker Processing, Training, Hyperparameter Tuning, and Pipelines. Reduced the **new-task configuration and submission-preparation cycle from 7 days to 1 day (about 86%)**, not model-training runtime.
+* MLP's cross-team scope covers data ingestion, preprocessing, distributed training, feature selection, evaluation, and an auditable model registry; my work covers its **application deployment, integration, job-submission tooling and AI assistant**.
+* Built **SageMaker Job Submitter as part of MLP**, packaging scripts and dependencies for SageMaker Processing, Training, Hyperparameter Tuning, and Pipelines. Reduced the **new-task configuration and submission-preparation cycle from 7 days to 1 day (about 86%)**.
 * Designed a **feature-engineering workflow** that selects informative features using **feature-label AUROC**, with **PyTorch/CUDA-accelerated computation**. Used **Amazon Bedrock** to assess whether candidate features make semantic sense alongside their statistical signal.
-* Developed **PagerDuty RAG incident-response assistant v2** on the company's GenAI platform, following the internal hackathon prototype. **Now used internally and recognized in a company shout-out**; retrieves incident context, troubleshooting guidance and resolution steps for on-call engineers.
+* Own design and development of an **Amazon Bedrock AI assistant for the ML training platform**, with **tool access to S3** (list and read), giving teams, managers and stakeholders fast explanations, recommendations and data lookup.
+* Trained an **XGBoost fraud-detection model** with the team, now **live in a customer-facing product**.
+* Built the **first version of PagerBuddy**, a hackathon project with **RAG retrieval** of incident context.
 * Mentored **cheque OCR quality assessment and text extraction** research. Identified a promising set of image-quality metrics consistent with human perception; the student completed a research presentation.
 * Guided **sequential tabular-data generation** research leading to **StDDPM**, a **submitted manuscript** with a Research Square preprint. The Student-t diffusion/LSTM method was evaluated on **1.06 million Czech banking transaction records across 4,500 accounts** [[Paper]](https://doi.org/10.21203/rs.3.rs-7624993/v1) [[Code]](https://github.com/OmidTarkhaneh/StDDPM).
 * Mentored **Seeam**, a **work-term student**, on an **input payload checker** from **June 2026**, and **Daniel**, a **Mitacs student**, on **graph neural networks (GNNs) for crime-ring detection** from **September 2026**.

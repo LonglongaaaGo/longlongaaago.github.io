@@ -38,12 +38,12 @@ St. John's, NL, Canada \textbar\ \href{mailto:lwlxhl@gmail.com}{lwlxhl@gmail.com
 \href{https://scholar.google.com/citations?user=TuxCf4UAAAAJ}{Google Scholar}
 
 \cvsection{Profile}
-Machine learning engineer with a Ph.D. in Computer Science who takes models \textbf{from research to working systems}. As a Senior Data Scientist at Nasdaq, I build \textbf{production ML systems for financial applications}: a \textbf{SageMaker job tool that cut new-task setup from 7 days to 1}, a \textbf{RAG assistant now used internally} and \textbf{GPU-accelerated feature engineering}. I co-developed a fine-tuning method (\textbf{NeurIPS 2025}) now part of \textbf{Hugging Face PEFT}, and earlier deployed a \textbf{real-time vision model at security gates}.
+Machine learning engineer with a Ph.D. in Computer Science and \textbf{8+ years of ML research and engineering} across graduate research and industry, who takes models \textbf{from research to working systems}. As a Senior Data Scientist at Nasdaq, I build \textbf{production ML systems for financial applications}, including a \textbf{SageMaker job tool that cut new-task setup from 7 days to 1}, and own the design of our ML platform's \textbf{Amazon Bedrock AI assistant}. I co-developed a fine-tuning method (\textbf{NeurIPS 2025}) now part of \textbf{Hugging Face PEFT}.
 
 \cvsection{Technical Skills}
 \textbf{Programming:} Python, SQL, C++, Bash, Git.\par
 \textbf{ML Engineering \& Cloud:} AWS SageMaker (Processing, Training, HPO, Pipelines), S3, Lambda, IAM, Amazon Bedrock; FastAPI, PostgreSQL, Docker, SLURM, CUDA.\par
-\textbf{Modeling:} PyTorch, Hugging Face Transformers/PEFT, fine-tuning (LLaMA 2, ViT), CNNs, Transformers, CLIP, latent diffusion, feature selection, few-shot classification, RAG.\par
+\textbf{Modeling:} deep learning in PyTorch and TensorFlow, Hugging Face Transformers/PEFT, fine-tuning (LLaMA 2, ViT), CNNs, object detection/segmentation, CLIP, latent diffusion, feature selection, XGBoost, RAG, LLM tool use.\par
 \textbf{Data \& Evaluation:} dataset collection and annotation tools, offline benchmarks, AUROC, OCR word accuracy, multi-seed and cross-dataset tests, significance testing.
 
 \cvsection{Professional Experience}
@@ -51,10 +51,12 @@ Machine learning engineer with a Ph.D. in Computer Science who takes models \tex
 \position{Senior Data Scientist, AI/Analytics}{Mar. 2025 -- Present}
 \begin{points}
 \item Built \textbf{SageMaker Job Submitter}, which packages scripts and dependencies for \textbf{Processing, Training, HPO and Pipelines} jobs, cutting \textbf{new-task configuration/submission preparation from 7 days to 1 (about 86\%)}.
-\item Integrated an existing cross-team \textbf{ML training platform into SageMaker}: networking and IAM, \textbf{PostgreSQL} storage for user state, and a \textbf{FastAPI backend on AWS Lambda}; now at the \textbf{internal deployment stage}.
-\item Developed \textbf{PagerDuty RAG incident-response assistant v2}, giving on-call engineers incident context, troubleshooting guidance and resolution steps; \textbf{now used internally}, following an award-winning hackathon prototype.
+\item Integrated a cross-team \textbf{ML training platform into SageMaker}: networking and IAM, \textbf{PostgreSQL} storage for user state, and a \textbf{FastAPI backend on AWS Lambda}.
+\item Own design and development of an \textbf{Amazon Bedrock AI assistant for the ML training platform}, with \textbf{tool access to S3} to give teams, managers and stakeholders fast explanations, recommendations and data lookup.
+\item Trained an \textbf{XGBoost fraud-detection model} with the team, now \textbf{live in a customer-facing product}.
 \item Designed \textbf{cross-scale ensemble feature selection for cheque-fraud ML}, removing \textbf{77.2\% of input features} while retaining competitive evaluation performance; presented results to \textbf{60+ attendees}.
-\item Wrote \textbf{PyTorch/CUDA-accelerated AUROC screening} to rank candidate fraud signals on the GPU, then used \textbf{Amazon Bedrock} to review whether the selected features made semantic sense.
+\item Ranked fraud signals with \textbf{PyTorch/CUDA-accelerated AUROC screening} and \textbf{Amazon Bedrock} review.
+\item Built the \textbf{first version of PagerBuddy}, a hackathon project with \textbf{RAG retrieval} of incident context.
 \end{points}
 
 \position{AI Algorithm Intern (two placements)}{May 2024 -- Jan. 2025}
@@ -100,22 +102,22 @@ Machine learning engineer with a Ph.D. in Computer Science who takes models \tex
 \project{\href{https://doi.org/10.1016/j.patcog.2024.111312}{Visual Style Prompt Learning -- Face Restoration} {\small\normalfont[\href{https://github.com/LonglongaaaGo/VSPBFR}{Code}]}}{First author; Pattern Recognition 2025}
 \begin{points}
 \item Trained on \textbf{70,000 FFHQ images at 512\,$\times$\,512}; runs at \textbf{12.3 FPS on one RTX 3080 Ti} with four denoising steps; \textbf{WebPhoto-Test FID 74.25 vs. CodeFormer's 83.17}.
-\item Checked the effect on \textbf{downstream models}: on CelebA-Test, FAN landmark error (NME) fell from \textbf{6.08\% to 2.43\%} and HSEmotion agreement rose from \textbf{79.73\% to 86.03\%}, against clean-image predictions.
+\item Improved \textbf{downstream model results}: on CelebA-Test, FAN landmark error (NME) fell from \textbf{6.08\% to 2.43\%} and HSEmotion agreement rose from \textbf{79.73\% to 86.03\%}, against clean-image predictions.
 \end{points}
 
 \project{\href{https://doi.org/10.1016/j.neucom.2021.08.030}{Category-Consistent Learning -- Vehicle Logo Recognition} {\small\normalfont[\href{https://github.com/LonglongaaaGo/CCML_Learning}{Code}]}}{First author; Neurocomputing 2021}
 \begin{points}
-\item Added a module that finds the logo region \textbf{without hand-drawn boxes}; on VLD-45 it raised the same network's \textbf{top-1 accuracy from 79.27\% to 92.63\% at 57.9 FPS}.
+\item Designed a module that finds the logo region \textbf{without hand-drawn boxes}; on VLD-45 it raised the same network's \textbf{top-1 accuracy from 79.27\% to 92.63\% at 57.9 FPS}.
 \end{points}
 
 \project{\href{https://doi.org/10.1109/TCSVT.2026.3720433}{DocPure -- One Model for Four Document-Repair Tasks} {\small\normalfont[\href{https://github.com/LingmingSSS/DocPure}{Code}]}}{Co-first author; IEEE TCSVT 2026}
 \begin{points}
-\item Tested \textbf{one prompt-free model on 12 datasets across 4 tasks}; on TDD deblurring vs. DocRes, \textbf{OCR word accuracy 61.27\% vs. 55.66\%} and \textbf{PSNR 32.55 vs. 28.34 dB}.
+\item Co-developed \textbf{one prompt-free model for 4 tasks, validated on 12 datasets}; on TDD deblurring vs. DocRes, \textbf{OCR word accuracy 61.27\% vs. 55.66\%} and \textbf{PSNR 32.55 vs. 28.34 dB}.
 \end{points}
 
 \project{\href{https://doi.org/10.21203/rs.3.rs-7624993/v1}{StDDPM -- Synthetic Financial Transactions} {\small\normalfont[\href{https://github.com/OmidTarkhaneh/StDDPM}{Code}]}}{Co-author; preprint}
 \begin{points}
-\item Contributed \textbf{software and validation}; diffusion model tested on \textbf{1.06 million Czech banking transactions}.
+\item Mentored the work and contributed \textbf{software and validation}; diffusion model tested on \textbf{1.06 million Czech banking transactions}.
 \end{points}
 
 \project{\href{https://doi.org/10.26599/CVM.2025.9450408}{GRIG -- Training Image Models on Small Datasets}}{First author; Computational Visual Media 2025}
