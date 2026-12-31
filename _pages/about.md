@@ -943,7 +943,7 @@ redirect_from:
       <h3><a href="{{ '/book/from-the-first-token/' | relative_url }}">From the First Token</a></h3>
       <p class="wl-meta">Building Language Models from Scratch · Free reading edition</p>
       <p>Start with text and token IDs, then work through prediction, gradients, attention and training. The book includes 70 exercises, runnable examples and teaching data.</p>
-      <p><a class="wl-button" href="{{ '/book/from-the-first-token/' | relative_url }}">Read, download &amp; practice</a> · <a href="{{ '/book/from-the-first-token/' | relative_url }}?lang=zh#read-online" lang="zh-CN">中文</a></p>
+      <p><a class="wl-button" href="{{ '/book/from-the-first-token/' | relative_url }}">Read, download &amp; practice</a> · <a href="{{ '/book/from-the-first-token/' | relative_url }}?lang=zh#read-online" lang="zh-CN">中文</a> · <a href="https://leanpub.com/from-the-first-token">Support on Leanpub</a></p>
     </article>
   </section>
 
